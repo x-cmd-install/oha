@@ -47,7 +47,7 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 10,759 · **Forks**: 311 · **Open issues**: 186 · **Contributors**: 53
+- **Stars**: 10,764 · **Forks**: 311 · **Open issues**: 186 · **Contributors**: 53
 
 ## Totals (cumulative)
 
@@ -57,12 +57,12 @@ Lowest-scoring checks:
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-10-29 | 1 | 6 | 1 | 1 | 2 | 11 |
-| last60d | 2026-09-29 | 1 | 14 | 1 | 1 | 2 | 22 |
-| 90d | 2026-08-30 | 1 | 16 | 1 | 1 | 2 | 26 |
-| last180d | 2026-06-01 | 3 | 25 | 2 | 2 | 2 | 49 |
-| 360d | 2025-12-03 | 6 | 45 | 14 | 11 | 6 | 95 |
-| last720d | 2024-12-08 | 13 | 135 | 17 | 30 | 15 | 464 |
+| 30d | 2026-10-30 | 1 | 6 | 1 | 1 | 2 | 11 |
+| last60d | 2026-09-30 | 1 | 14 | 1 | 1 | 2 | 22 |
+| 90d | 2026-08-31 | 1 | 16 | 1 | 1 | 2 | 26 |
+| last180d | 2026-06-02 | 3 | 25 | 2 | 2 | 2 | 49 |
+| 360d | 2025-12-04 | 6 | 45 | 14 | 11 | 6 | 95 |
+| last720d | 2024-12-09 | 13 | 135 | 17 | 29 | 15 | 464 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for oha lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261128.yml` · 2026-11-28T07:38:27Z._
+_Snapshot: `data/card/261129.yml` · 2026-11-29T07:10:23Z._
