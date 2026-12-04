@@ -1,14 +1,36 @@
-- repo: arch
-  subrepo: extra
+- repo: crates_io
   srcname: oha
-  binname: oha
   visiblename: oha
   version: 1.17.0
-  origversion: 1.17.0-1
+  origversion: null
   status: newest
-  summary: Ohayou(おはよう), HTTP load generator, inspired by rakyll/hey with tui animation
-  licenses:
-    - MIT
+  summary: Ohayou(おはよう), HTTP load generator, inspired by rakyll/hey with tui animation.
+- repo: freebsd
+  srcname: net/oha
+  binname: oha
+  visiblename: net/oha
+  version: 1.14.0
+  origversion: 1.14.0_5
+  status: outdated
+  summary: Web load generator
+  maintainers:
+    - otis@freebsd.org
+  categories:
+    - net
+- repo: homebrew
+  srcname: oha
+  visiblename: oha
+  version: 1.17.0
+  origversion: null
+  status: newest
+  summary: HTTP load generator, inspired by rakyll/hey with tui animation
+- repo: homebrew
+  srcname: oha
+  visiblename: oha
+  version: HEAD
+  origversion: null
+  status: rolling
+  summary: HTTP load generator, inspired by rakyll/hey with tui animation
 - repo: alpine_edge
   subrepo: testing
   srcname: oha
@@ -51,6 +73,17 @@
     - MIT
   categories:
     - Networking/Remote access
+- repo: arch
+  subrepo: extra
+  srcname: oha
+  binname: oha
+  visiblename: oha
+  version: 1.17.0
+  origversion: 1.17.0-1
+  status: newest
+  summary: Ohayou(おはよう), HTTP load generator, inspired by rakyll/hey with tui animation
+  licenses:
+    - MIT
 - repo: aur
   srcname: oha-git
   binname: oha-git
@@ -63,39 +96,6 @@
     - chocobo1@aur
   licenses:
     - MIT
-- repo: crates_io
-  srcname: oha
-  visiblename: oha
-  version: 1.17.0
-  origversion: null
-  status: newest
-  summary: Ohayou(おはよう), HTTP load generator, inspired by rakyll/hey with tui animation.
-- repo: freebsd
-  srcname: net/oha
-  binname: oha
-  visiblename: net/oha
-  version: 1.14.0
-  origversion: 1.14.0_5
-  status: outdated
-  summary: Web load generator
-  maintainers:
-    - otis@freebsd.org
-  categories:
-    - net
-- repo: homebrew
-  srcname: oha
-  visiblename: oha
-  version: 1.17.0
-  origversion: null
-  status: newest
-  summary: HTTP load generator, inspired by rakyll/hey with tui animation
-- repo: homebrew
-  srcname: oha
-  visiblename: oha
-  version: HEAD
-  origversion: null
-  status: rolling
-  summary: HTTP load generator, inspired by rakyll/hey with tui animation
 - repo: macports
   srcname: net/oha
   binname: oha
@@ -194,6 +194,17 @@
   version: 1.14.0
   origversion: null
   status: outdated
+  summary: HTTP load generator inspired by rakyll/hey with tui animation
+  maintainers:
+    - jpds@github
+  licenses:
+    - MIT
+- repo: nix_stable_26_11
+  srcname: oha
+  visiblename: oha
+  version: 1.17.0
+  origversion: null
+  status: newest
   summary: HTTP load generator inspired by rakyll/hey with tui animation
   maintainers:
     - jpds@github
