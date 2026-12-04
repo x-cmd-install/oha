@@ -14,11 +14,11 @@ x install oha
 
 ## Code insight
 
-Total: **9,259** lines of code across **26** files in the top 5 languages.
+Total: **9,385** lines of code across **26** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 8,611 | 294 | 911 | 20 |
+| Rust | 8,737 | 292 | 915 | 20 |
 | Json | 484 | 0 | 0 | 1 |
 | Toml | 127 | 7 | 17 | 3 |
 | Dockerfile | 21 | 0 | 7 | 1 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.17.0` (2026-11-14)
-- **Last commit**: 2026-11-18
+- **Last commit**: 2026-12-03
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 10,792 · **Forks**: 313 · **Open issues**: 186 · **Contributors**: 53
+- **Stars**: 10,810 · **Forks**: 313 · **Open issues**: 186 · **Contributors**: 53
 
 ## Totals (cumulative)
 
-- **Releases**: 55 · **Merged PRs**: 466 · **Open PRs**: 20 · **Closed issues**: 144 · **Open issues**: 42 · **Commits**: 1689
+- **Releases**: 55 · **Merged PRs**: 467 · **Open PRs**: 19 · **Closed issues**: 144 · **Open issues**: 42 · **Commits**: 1693
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-02 | 1 | 4 | 2 | 1 | 2 | 6 |
-| last60d | 2026-10-03 | 1 | 14 | 3 | 1 | 2 | 18 |
-| 90d | 2026-09-03 | 1 | 16 | 3 | 1 | 2 | 26 |
-| last180d | 2026-06-05 | 3 | 25 | 3 | 2 | 2 | 49 |
-| 360d | 2025-12-07 | 6 | 44 | 16 | 11 | 6 | 94 |
-| last720d | 2024-12-12 | 13 | 135 | 19 | 29 | 15 | 464 |
+| 30d | 2026-11-04 | 1 | 5 | 1 | 1 | 2 | 9 |
+| last60d | 2026-10-05 | 1 | 13 | 2 | 1 | 2 | 21 |
+| 90d | 2026-09-05 | 1 | 17 | 2 | 1 | 2 | 29 |
+| last180d | 2026-06-07 | 3 | 26 | 2 | 2 | 2 | 52 |
+| 360d | 2025-12-09 | 6 | 45 | 15 | 10 | 6 | 97 |
+| last720d | 2024-12-14 | 13 | 136 | 18 | 28 | 14 | 468 |
 
 ## Release assets
 
@@ -78,7 +78,7 @@ Lowest-scoring checks:
 
 ## Distribution status
 
-Reported by **21** distros on [repology.org](https://repology.org/project/oha). **9** are ✅ on the latest upstream release, **10** are ⚠️ on an older version.
+Reported by **22** distros on [repology.org](https://repology.org/project/oha). **10** are ✅ on the latest upstream release, **10** are ⚠️ on an older version.
 
 | Distro | Version | Status |
 |--------|---------|--------|
@@ -96,4 +96,4 @@ Install metadata for oha lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261202.yml` · 2026-12-02T21:25:04Z._
+_Snapshot: `data/card/261204.yml` · 2026-12-04T01:42:30Z._
