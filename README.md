@@ -14,11 +14,11 @@ x install oha
 
 ## Code insight
 
-Total: **9,518** lines of code across **26** files in the top 5 languages.
+Total: **9,620** lines of code across **26** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 8,870 | 294 | 927 | 20 |
+| Rust | 8,972 | 296 | 935 | 20 |
 | Json | 484 | 0 | 0 | 1 |
 | Toml | 127 | 7 | 17 | 3 |
 | Dockerfile | 21 | 0 | 7 | 1 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.17.0` (2026-11-14)
-- **Last commit**: 2026-12-11
+- **Last commit**: 2026-12-12
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 10,884 · **Forks**: 319 · **Open issues**: 186 · **Contributors**: 54
+- **Stars**: 10,873 · **Forks**: 318 · **Open issues**: 186 · **Contributors**: 55
 
 ## Totals (cumulative)
 
-- **Releases**: 55 · **Merged PRs**: 470 · **Open PRs**: 20 · **Closed issues**: 144 · **Open issues**: 42 · **Commits**: 1702
+- **Releases**: 55 · **Merged PRs**: 472 · **Open PRs**: 19 · **Closed issues**: 144 · **Open issues**: 42 · **Commits**: 1708
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-11 | 1 | 8 | 2 | 1 | 2 | 13 |
-| last60d | 2026-10-12 | 1 | 14 | 3 | 1 | 2 | 24 |
-| 90d | 2026-09-12 | 1 | 18 | 3 | 1 | 2 | 31 |
-| last180d | 2026-06-14 | 3 | 29 | 3 | 2 | 2 | 58 |
-| 360d | 2025-12-16 | 6 | 44 | 16 | 10 | 6 | 97 |
-| last720d | 2024-12-21 | 13 | 138 | 19 | 27 | 13 | 474 |
+| 30d | 2026-11-12 | 1 | 8 | 1 | 0 | 2 | 17 |
+| last60d | 2026-10-13 | 1 | 16 | 2 | 1 | 2 | 28 |
+| 90d | 2026-09-13 | 1 | 20 | 2 | 1 | 2 | 35 |
+| last180d | 2026-06-15 | 3 | 31 | 2 | 2 | 2 | 62 |
+| 360d | 2025-12-17 | 5 | 46 | 15 | 10 | 6 | 101 |
+| last720d | 2024-12-22 | 13 | 139 | 18 | 27 | 13 | 480 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for oha lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261211.yml` · 2026-12-11T14:56:20Z._
+_Snapshot: `data/card/261212.yml` · 2026-12-12T14:52:43Z._
