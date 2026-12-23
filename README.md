@@ -51,18 +51,18 @@ Lowest-scoring checks:
 
 ## Totals (cumulative)
 
-- **Releases**: 55 · **Merged PRs**: 477 · **Open PRs**: 20 · **Closed issues**: 144 · **Open issues**: 42 · **Commits**: 1718
+- **Releases**: 55 · **Merged PRs**: 477 · **Open PRs**: 21 · **Closed issues**: 144 · **Open issues**: 42 · **Commits**: 1718
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-22 | 0 | 11 | 2 | 0 | 1 | 18 |
-| last60d | 2026-10-23 | 1 | 17 | 3 | 1 | 2 | 29 |
-| 90d | 2026-09-23 | 1 | 25 | 3 | 1 | 2 | 40 |
-| last180d | 2026-06-25 | 3 | 35 | 3 | 2 | 2 | 66 |
-| 360d | 2025-12-27 | 5 | 51 | 16 | 10 | 4 | 106 |
-| last720d | 2025-01-01 | 13 | 144 | 19 | 27 | 13 | 484 |
+| 30d | 2026-11-23 | 0 | 11 | 3 | 0 | 1 | 18 |
+| last60d | 2026-10-24 | 1 | 17 | 4 | 1 | 2 | 29 |
+| 90d | 2026-09-24 | 1 | 25 | 4 | 1 | 2 | 40 |
+| last180d | 2026-06-26 | 3 | 35 | 4 | 2 | 2 | 66 |
+| 360d | 2025-12-28 | 5 | 51 | 17 | 10 | 4 | 106 |
+| last720d | 2025-01-02 | 13 | 144 | 20 | 26 | 13 | 484 |
 
 ## Release assets
 
@@ -76,17 +76,6 @@ Lowest-scoring checks:
 | [oha-windows-amd64-pgo.exe](https://github.com/hatoo/oha/releases/download/v1.17.0/oha-windows-amd64-pgo.exe) | 6.7 MiB | `native/win/x64` |
 | [oha-windows-amd64.exe](https://github.com/hatoo/oha/releases/download/v1.17.0/oha-windows-amd64.exe) | 7.6 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **22** distros on [repology.org](https://repology.org/project/oha). **13** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `1.17.0` | ✅ latest |
-| Homebrew | `1.17.0` | ✅ latest |
-| Nix unstable | `1.17.0` | ✅ latest |
-| Alpine edge | `1.17.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for oha lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `oha` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -96,4 +85,4 @@ Install metadata for oha lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261222.yml` · 2026-12-22T06:40:39Z._
+_Snapshot: `data/card/261223.yml` · 2026-12-23T05:50:33Z._
