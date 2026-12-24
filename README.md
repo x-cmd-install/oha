@@ -14,11 +14,11 @@ x install oha
 
 ## Code insight
 
-Total: **9,665** lines of code across **26** files in the top 5 languages.
+Total: **9,677** lines of code across **26** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 9,017 | 297 | 942 | 20 |
+| Rust | 9,029 | 297 | 943 | 20 |
 | Json | 484 | 0 | 0 | 1 |
 | Toml | 127 | 7 | 17 | 3 |
 | Dockerfile | 21 | 0 | 7 | 1 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.17.0` (2026-11-14)
-- **Last commit**: 2026-12-20
+- **Last commit**: 2026-12-23
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 10,825 · **Forks**: 321 · **Open issues**: 186 · **Contributors**: 56
+- **Stars**: 10,828 · **Forks**: 323 · **Open issues**: 186 · **Contributors**: 57
 
 ## Totals (cumulative)
 
-- **Releases**: 55 · **Merged PRs**: 477 · **Open PRs**: 21 · **Closed issues**: 144 · **Open issues**: 42 · **Commits**: 1718
+- **Releases**: 55 · **Merged PRs**: 479 · **Open PRs**: 23 · **Closed issues**: 145 · **Open issues**: 41 · **Commits**: 1722
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-23 | 0 | 11 | 3 | 0 | 1 | 18 |
-| last60d | 2026-10-24 | 1 | 17 | 4 | 1 | 2 | 29 |
-| 90d | 2026-09-24 | 1 | 25 | 4 | 1 | 2 | 40 |
-| last180d | 2026-06-26 | 3 | 35 | 4 | 2 | 2 | 66 |
-| 360d | 2025-12-28 | 5 | 51 | 17 | 10 | 4 | 106 |
-| last720d | 2025-01-02 | 13 | 144 | 20 | 26 | 13 | 484 |
+| 30d | 2026-11-24 | 0 | 13 | 5 | 1 | 0 | 20 |
+| last60d | 2026-10-25 | 1 | 19 | 6 | 2 | 1 | 31 |
+| 90d | 2026-09-25 | 1 | 27 | 6 | 2 | 1 | 42 |
+| last180d | 2026-06-27 | 3 | 37 | 6 | 3 | 1 | 68 |
+| 360d | 2025-12-29 | 5 | 53 | 19 | 11 | 3 | 108 |
+| last720d | 2025-01-03 | 13 | 146 | 22 | 27 | 12 | 488 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for oha lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261223.yml` · 2026-12-23T05:50:33Z._
+_Snapshot: `data/card/261224.yml` · 2026-12-24T05:55:07Z._
