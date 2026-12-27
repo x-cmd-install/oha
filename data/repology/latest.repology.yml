@@ -1,12 +1,12 @@
-- repo: arch
-  subrepo: extra
+- repo: nix_stable_25_11
   srcname: oha
-  binname: oha
   visiblename: oha
-  version: 1.17.0
-  origversion: 1.17.0-1
-  status: newest
-  summary: Ohayou(おはよう), HTTP load generator, inspired by rakyll/hey with tui animation
+  version: 1.11.0
+  origversion: null
+  status: outdated
+  summary: HTTP load generator inspired by rakyll/hey with tui animation
+  maintainers:
+    - fallback-mnt-nix@repology
   licenses:
     - MIT
 - repo: alpine_edge
@@ -51,6 +51,17 @@
     - MIT
   categories:
     - Networking/Remote access
+- repo: arch
+  subrepo: extra
+  srcname: oha
+  binname: oha
+  visiblename: oha
+  version: 1.17.0
+  origversion: 1.17.0-1
+  status: newest
+  summary: Ohayou(おはよう), HTTP load generator, inspired by rakyll/hey with tui animation
+  licenses:
+    - MIT
 - repo: aur
   srcname: oha-git
   binname: oha-git
@@ -177,17 +188,6 @@
     - figsoda@pm.me
   licenses:
     - MIT
-- repo: nix_stable_25_11
-  srcname: oha
-  visiblename: oha
-  version: 1.11.0
-  origversion: null
-  status: outdated
-  summary: HTTP load generator inspired by rakyll/hey with tui animation
-  maintainers:
-    - fallback-mnt-nix@repology
-  licenses:
-    - MIT
 - repo: nix_stable_26_05
   srcname: oha
   visiblename: oha
@@ -242,3 +242,15 @@
     - gouranga.das.khulna@gmail.com
   categories:
     - Networking
+- repo: vaur
+  srcname: oha-git
+  binname: oha-git
+  visiblename: oha-git
+  version: 1.13.0.r0.g2eb7b9e
+  origversion: 1.13.0.r0.g2eb7b9e-1
+  status: rolling
+  summary: Ohayou(おはよう), HTTP load generator, inspired by rakyll/hey with tui animation
+  maintainers:
+    - chocobo1@aur
+  licenses:
+    - MIT
