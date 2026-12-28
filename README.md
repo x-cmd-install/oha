@@ -14,11 +14,11 @@ x install oha
 
 ## Code insight
 
-Total: **9,761** lines of code across **26** files in the top 5 languages.
+Total: **9,834** lines of code across **26** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 9,113 | 301 | 947 | 20 |
+| Rust | 9,186 | 304 | 952 | 20 |
 | Json | 484 | 0 | 0 | 1 |
 | Toml | 127 | 7 | 17 | 3 |
 | Dockerfile | 21 | 0 | 7 | 1 |
@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 10,836 · **Forks**: 327 · **Open issues**: 186 · **Contributors**: 59
+- **Stars**: 10,838 · **Forks**: 328 · **Open issues**: 186 · **Contributors**: 61
 
 ## Totals (cumulative)
 
-- **Releases**: 55 · **Merged PRs**: 484 · **Open PRs**: 25 · **Closed issues**: 145 · **Open issues**: 41 · **Commits**: 1733
+- **Releases**: 55 · **Merged PRs**: 487 · **Open PRs**: 30 · **Closed issues**: 145 · **Open issues**: 41 · **Commits**: 1739
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-27 | 0 | 18 | 7 | 0 | 0 | 21 |
-| last60d | 2026-10-28 | 1 | 24 | 8 | 2 | 1 | 32 |
-| 90d | 2026-09-28 | 1 | 32 | 8 | 2 | 1 | 44 |
-| last180d | 2026-06-30 | 3 | 42 | 8 | 3 | 1 | 74 |
-| 360d | 2026-01-01 | 5 | 58 | 21 | 10 | 3 | 111 |
-| last720d | 2025-01-06 | 13 | 147 | 24 | 27 | 12 | 481 |
+| 30d | 2026-11-28 | 0 | 21 | 12 | 0 | 0 | 24 |
+| last60d | 2026-10-29 | 1 | 27 | 13 | 2 | 1 | 35 |
+| 90d | 2026-09-29 | 1 | 35 | 13 | 2 | 1 | 47 |
+| last180d | 2026-07-01 | 3 | 45 | 13 | 3 | 1 | 77 |
+| 360d | 2026-01-02 | 5 | 61 | 26 | 10 | 3 | 114 |
+| last720d | 2025-01-07 | 13 | 150 | 29 | 27 | 12 | 484 |
 
 ## Release assets
 
@@ -96,4 +96,4 @@ Install metadata for oha lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261227.yml` · 2026-12-27T05:31:44Z._
+_Snapshot: `data/card/261228.yml` · 2026-12-28T06:01:27Z._
