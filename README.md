@@ -14,11 +14,11 @@ x install oha
 
 ## Code insight
 
-Total: **9,834** lines of code across **26** files in the top 5 languages.
+Total: **10,058** lines of code across **26** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 9,186 | 304 | 952 | 20 |
+| Rust | 9,410 | 311 | 973 | 20 |
 | Json | 484 | 0 | 0 | 1 |
 | Toml | 127 | 7 | 17 | 3 |
 | Dockerfile | 21 | 0 | 7 | 1 |
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.17.0` (2026-11-14)
-- **Last commit**: 2026-12-27
+- **Last commit**: 2026-12-29
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 10,838 · **Forks**: 328 · **Open issues**: 186 · **Contributors**: 61
+- **Stars**: 10,838 · **Forks**: 329 · **Open issues**: 186 · **Contributors**: 63
 
 ## Totals (cumulative)
 
-- **Releases**: 55 · **Merged PRs**: 487 · **Open PRs**: 30 · **Closed issues**: 145 · **Open issues**: 41 · **Commits**: 1739
+- **Releases**: 55 · **Merged PRs**: 493 · **Open PRs**: 24 · **Closed issues**: 145 · **Open issues**: 41 · **Commits**: 1751
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-28 | 0 | 21 | 12 | 0 | 0 | 24 |
-| last60d | 2026-10-29 | 1 | 27 | 13 | 2 | 1 | 35 |
-| 90d | 2026-09-29 | 1 | 35 | 13 | 2 | 1 | 47 |
-| last180d | 2026-07-01 | 3 | 45 | 13 | 3 | 1 | 77 |
-| 360d | 2026-01-02 | 5 | 61 | 26 | 10 | 3 | 114 |
-| last720d | 2025-01-07 | 13 | 150 | 29 | 27 | 12 | 484 |
+| 30d | 2026-11-29 | 0 | 27 | 6 | 0 | 0 | 30 |
+| last60d | 2026-10-30 | 1 | 33 | 7 | 2 | 1 | 41 |
+| 90d | 2026-09-30 | 1 | 41 | 7 | 2 | 1 | 53 |
+| last180d | 2026-07-02 | 3 | 51 | 7 | 3 | 1 | 83 |
+| 360d | 2026-01-03 | 5 | 66 | 20 | 10 | 3 | 120 |
+| last720d | 2025-01-08 | 13 | 156 | 23 | 27 | 12 | 488 |
 
 ## Release assets
 
@@ -76,17 +76,6 @@ Lowest-scoring checks:
 | [oha-windows-amd64-pgo.exe](https://github.com/hatoo/oha/releases/download/v1.17.0/oha-windows-amd64-pgo.exe) | 6.7 MiB | `native/win/x64` |
 | [oha-windows-amd64.exe](https://github.com/hatoo/oha/releases/download/v1.17.0/oha-windows-amd64.exe) | 7.6 MiB | `native/win/x64` |
 
-## Distribution status
-
-Reported by **23** distros on [repology.org](https://repology.org/project/oha). **13** are ✅ on the latest upstream release, **7** are ⚠️ on an older version.
-
-| Distro | Version | Status |
-|--------|---------|--------|
-| Arch | `1.17.0` | ✅ latest |
-| Homebrew | `1.17.0` | ✅ latest |
-| Nix unstable | `1.17.0` | ✅ latest |
-| Alpine edge | `1.17.0` | ✅ latest |
-
 ## Improve this data
 
 Install metadata for oha lives in the [x-cmd/install](https://github.com/x-cmd/install) index — a curated YAML package list that x-cmd consumes at install time. If `oha` is missing, out of date, or installs incorrectly, please open an issue or PR there:
@@ -96,4 +85,4 @@ Install metadata for oha lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261228.yml` · 2026-12-28T06:01:27Z._
+_Snapshot: `data/card/261229.yml` · 2026-12-29T07:09:44Z._
