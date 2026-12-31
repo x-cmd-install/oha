@@ -14,11 +14,11 @@ x install oha
 
 ## Code insight
 
-Total: **10,058** lines of code across **26** files in the top 5 languages.
+Total: **10,246** lines of code across **27** files in the top 5 languages.
 
 | Language | Code | Comments | Blanks | Files |
 |----------|-----:|---------:|-------:|------:|
-| Rust | 9,410 | 311 | 973 | 20 |
+| Rust | 9,598 | 311 | 986 | 21 |
 | Json | 484 | 0 | 0 | 1 |
 | Toml | 127 | 7 | 17 | 3 |
 | Dockerfile | 21 | 0 | 7 | 1 |
@@ -26,7 +26,7 @@ Total: **10,058** lines of code across **26** files in the top 5 languages.
 
 ## OpenSSF Scorecard
 
-Overall score: **5 / 10**
+Overall score: **5.4 / 10**
 
 Lowest-scoring checks:
 
@@ -42,27 +42,27 @@ Lowest-scoring checks:
 ## Release
 
 - **Latest**: `v1.17.0` (2026-11-14)
-- **Last commit**: 2026-12-29
+- **Last commit**: 2026-12-30
 - **Assets in release**: 7
 
 ## Popularity
 
-- **Stars**: 10,838 · **Forks**: 332 · **Open issues**: 187 · **Contributors**: 63
+- **Stars**: 10,840 · **Forks**: 333 · **Open issues**: 187 · **Contributors**: 66
 
 ## Totals (cumulative)
 
-- **Releases**: 55 · **Merged PRs**: 493 · **Open PRs**: 27 · **Closed issues**: 145 · **Open issues**: 42 · **Commits**: 1751
+- **Releases**: 55 · **Merged PRs**: 497 · **Open PRs**: 25 · **Closed issues**: 146 · **Open issues**: 41 · **Commits**: 1760
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-30 | 0 | 27 | 9 | 0 | 1 | 30 |
-| last60d | 2026-10-31 | 1 | 33 | 9 | 2 | 2 | 41 |
-| 90d | 2026-10-01 | 1 | 41 | 10 | 2 | 2 | 53 |
-| last180d | 2026-07-03 | 3 | 51 | 10 | 3 | 2 | 83 |
-| 360d | 2026-01-04 | 5 | 66 | 23 | 10 | 4 | 120 |
-| last720d | 2025-01-09 | 13 | 154 | 26 | 27 | 12 | 485 |
+| 30d | 2026-12-01 | 0 | 31 | 7 | 1 | 0 | 35 |
+| last60d | 2026-11-01 | 1 | 36 | 7 | 3 | 1 | 46 |
+| 90d | 2026-10-02 | 1 | 45 | 8 | 3 | 1 | 58 |
+| last180d | 2026-07-04 | 3 | 55 | 8 | 4 | 1 | 88 |
+| 360d | 2026-01-05 | 5 | 70 | 21 | 10 | 3 | 125 |
+| last720d | 2025-01-10 | 13 | 154 | 24 | 27 | 11 | 486 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for oha lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261230.yml` · 2026-12-30T06:05:07Z._
+_Snapshot: `data/card/261231.yml` · 2026-12-31T06:06:39Z._
