@@ -47,22 +47,22 @@ Lowest-scoring checks:
 
 ## Popularity
 
-- **Stars**: 10,842 · **Forks**: 335 · **Open issues**: 188 · **Contributors**: 68
+- **Stars**: 10,844 · **Forks**: 338 · **Open issues**: 188 · **Contributors**: 68
 
 ## Totals (cumulative)
 
-- **Releases**: 55 · **Merged PRs**: 500 · **Open PRs**: 26 · **Closed issues**: 146 · **Open issues**: 42 · **Commits**: 1763
+- **Releases**: 55 · **Merged PRs**: 500 · **Open PRs**: 29 · **Closed issues**: 146 · **Open issues**: 42 · **Commits**: 1763
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-12-02 | 0 | 32 | 8 | 1 | 1 | 38 |
-| last60d | 2026-11-02 | 1 | 38 | 8 | 3 | 2 | 49 |
-| 90d | 2026-10-03 | 1 | 48 | 9 | 3 | 2 | 61 |
-| last180d | 2026-07-05 | 3 | 58 | 9 | 4 | 2 | 91 |
-| 360d | 2026-01-06 | 5 | 72 | 22 | 10 | 4 | 128 |
-| last720d | 2025-01-11 | 13 | 154 | 25 | 27 | 12 | 481 |
+| 30d | 2026-12-03 | 0 | 32 | 11 | 1 | 1 | 38 |
+| last60d | 2026-11-03 | 1 | 38 | 11 | 3 | 2 | 49 |
+| 90d | 2026-10-04 | 1 | 46 | 12 | 3 | 2 | 61 |
+| last180d | 2026-07-06 | 3 | 58 | 12 | 4 | 2 | 91 |
+| 360d | 2026-01-07 | 5 | 72 | 25 | 10 | 4 | 128 |
+| last720d | 2025-01-12 | 12 | 153 | 28 | 27 | 12 | 473 |
 
 ## Release assets
 
@@ -85,4 +85,4 @@ Install metadata for oha lives in the [x-cmd/install](https://github.com/x-cmd/i
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/270101.yml` · 2027-01-01T06:35:30Z._
+_Snapshot: `data/card/270102.yml` · 2027-01-02T05:56:41Z._
